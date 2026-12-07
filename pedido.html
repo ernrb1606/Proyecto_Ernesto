@@ -70,7 +70,7 @@ button:hover {
         max-width: 100%;
         box-sizing: border-box;
 }
-
+}
 @media (max-width: 600px) {
     body {
         width: 100%;
@@ -79,6 +79,7 @@ button:hover {
         padding: 0 10px;
         box-sizing: border-box;
         overflow: auto;
+}
 }
 h1 { 
     font-size: 27px;
@@ -136,7 +137,7 @@ button {
         <button id="pedido">Realizar pedido</button>
         <p id="resultado"></p>
         <br>
-        <a href="index.html"><button class="Listas-productos3">Volver</button></a>
+        <a href="w3school.html"><button class="Listas-productos3">Volver</button></a>
     </div>
     <script>
     const contenedorTexto = document.getElementById('textoRecibido');
@@ -149,34 +150,31 @@ button {
 </script>
     <script>
         const boton = document.getElementById("pedido");
-
-        boton.addEventListener("click", function() {
+if(boton){
+        boton.addEventListener("click", function(event) {
+            if(event)event.preventDefault();
             const nombre = document.getElementById("nombre").value.trim();
             const telefono = document.getElementById("telefono").value.trim();
             const pago = document.getElementById("pago").value;
+      const totalTexto=contenedorTexto ? contenedorTexto.textContent:totalRecuperado;
 
-            if (nombre === "" || telefono === "") {
-                Swal.fire({
-                    icon: "error",
-                    title: "Por favor llena los datos solicitados",
-                    text: "Escribe tu nombre y teléfono para continuar."
-                });
-            } else {
-                const totalTexto = totalRecuperado
-                    ? "$ " + totalRecuperado
-                    : "[No se registro compra]";
+      if (nombre === "" || telefono === "") { Swal.fire({ title: "¡Faltan datos!", text: "Debes ingresar tu nombre y teléfono.", icon: "warning" }); return; }
 
-                Swal.fire({
-                    title: "¡Pedido realizado!",
-                    html: "<b>Resumen de tu pedido</b><br><br>" +
-                          "Cliente: " + nombre + "<br>" +
-                          "Teléfono: " + telefono + "<br>" +
-                          "Método de pago: " + pago + "<br><br>" +
-                          "<b>Total a pagar: " + totalTexto + "</b>",
-                    icon: "success"
-                });
-            }
-        });
+               Swal.fire({ 
+                title: "¡Pedido realizado!", 
+                html: "<b>Resumen de tu pedido</b><br><br>" + 
+                "Cliente: " + nombre + "<br>" + 
+                "Teléfono: " + telefono + "<br>" + 
+                "Método de pago: " + pago + "<br><br>" + 
+                "<b>Total a pagar: " + totalTexto + 
+                "</b>", imageUrl: "img/codigo.png",
+                imageWidth: 250, 
+                imageHeight: 120, 
+                imageAlt: "Código de barras", 
+                icon: "success" 
+             }); 
+            });
+}
     </script>
 </body>
 </html>

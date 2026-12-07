@@ -40,7 +40,7 @@ onclick="w3_close()"
 class="w3-bar-item w3-button">
 Inicio </a>
 
-<a href="pedido.html"
+<a href="index.pedido.html"
 onclick="w3_close()"
 class="w3-bar-item w3-button">
 Tienda </a>
@@ -561,5 +561,11 @@ style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px">
             <p><strong>🕐 Horario:</strong>  6:00 am | 9:00 pm </p>
         </div>
         <p style="margin-top: 25px; font-size: 13px; color: #777;">© 2026 Mi Pan — Con amor, horneado cada día</p>
+        <p> Vistitas en este navegador: <span id="visitas">0 </span></p>
+        <script>
+            const total= Number(localStorage.getItem('visitas_pagina') ||0) +1;
+            localStorage.setItem('visitas_pagina',total);
+            document.getElementById('visitas').textContent=total;
+        </script> 
     </footer> 
 </html>
