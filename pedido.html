@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completar pedido - MiPan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+body {
+    background-color: #fff0dc;
+    font-family: Arial;
+    text-align: center; 
+    background-size:cover; 
+    overflow: hidden;
+    margin: 20px auto;
+    padding:0;
+    width: 90%;
+    height: 90px;
+}
+
+h1 {
+    color: #c62828;
+}
+.formulario {
+    background-color: white;
+    width: 320px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 3px 10px #999;
+} 
+label {
+    display: block;
+    margin-top: 12px;
+    color: #444;
+    font-weight: bold;
+}
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+button {
+    background-color: #A34735;
+    color: #FAF3E6;
+    padding: 12px;
+    border: 2px solid #79503B;
+    border-radius: 8px;
+    margin-top: 20px;
+    width: 95%;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1A1A1A;
+    color: white;
+}
+
+@media (max-width: 900px) {
+    body {
+        width: 95%;
+        height: auto;
+        overflow: auto;
+}
+.formulario {
+        width: 320px;
+        max-width: 100%;
+        box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    body {
+        width: 100%;
+        height: auto;
+        margin: 15px auto;
+        padding: 0 10px;
+        box-sizing: border-box;
+        overflow: auto;
+}
+h1 { 
+    font-size: 27px;
+}
+    .formulario {
+        width: 100%;
+        max-width: 320px;
+        padding: 20px;
+        box-sizing: border-box;
+}
+input, select {
+        width: 100%;
+        box-sizing: border-box;
+}
+button {
+    width: 100%;
+    box-sizing: border-box;
+    }
+        
+.Listas-productos3 {
+    display: inline-block;
+    background-color: #A34735;
+    color: white;
+    border: 2px solid #610C04;
+    border-radius: 6px;
+    padding: 15px 20px;
+    font-size: 18px;
+    margin: 10px;
+}
+
+.Listas-productos3:hover {
+    background-color: #1A1A1A;
+    color: white;
+}
+
+    </style>
+</head>
+<body background="img/pancito.jpg">
+    <p class="resultado" id="textoRecibido" style="font-size: 0.1px;">Esperando datos...</p>
+</div>
+    <h1>¡Completa tu pedido de MiPan!</h1>
+    <p>Ingresa tus datos para finalizar tu compra.</p>
+    <div class="formulario">
+        <label>Nombre del cliente:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+        <label>Teléfono:</label>
+        <input type="tel" id="telefono" placeholder="Escribe tu teléfono">
+
+        <label>Método de pago:</label>
+        <select id="pago">
+            <option value="Efectivo">Efectivo</option>
+            <option value="Tarjeta">Tarjeta</option>
+        </select>
+        <button id="pedido">Realizar pedido</button>
+        <p id="resultado"></p>
+        <br>
+        <a href="index.html"><button class="Listas-productos3">Volver</button></a>
+    </div>
+    <script>
+    const contenedorTexto = document.getElementById('textoRecibido');
+    const totalRecuperado = localStorage.getItem('totalGuardado');
+    if (totalRecuperado) {
+        contenedorTexto.textContent = `$ ${totalRecuperado}`;
+    } else {
+        contenedorTexto.textContent = "[No se registro compra]";
+    }
+</script>
+    <script>
+        const boton = document.getElementById("pedido");
+
+        boton.addEventListener("click", function() {
+            const nombre = document.getElementById("nombre").value.trim();
+            const telefono = document.getElementById("telefono").value.trim();
+            const pago = document.getElementById("pago").value;
+
+            if (nombre === "" || telefono === "") {
+                Swal.fire({
+                    icon: "error",
+                    title: "Por favor llena los datos solicitados",
+                    text: "Escribe tu nombre y teléfono para continuar."
+                });
+            } else {
+                const totalTexto = totalRecuperado
+                    ? "$ " + totalRecuperado
+                    : "[No se registro compra]";
+
+                Swal.fire({
+                    title: "¡Pedido realizado!",
+                    html: "<b>Resumen de tu pedido</b><br><br>" +
+                          "Cliente: " + nombre + "<br>" +
+                          "Teléfono: " + telefono + "<br>" +
+                          "Método de pago: " + pago + "<br><br>" +
+                          "<b>Total a pagar: " + totalTexto + "</b>",
+                    icon: "success"
+                });
+            }
+        });
+    </script>
+</body>
+</html>

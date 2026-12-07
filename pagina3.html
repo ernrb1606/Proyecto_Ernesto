@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+
+<html>
+<title>W3.CSS 🥯MiPan🥯</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Karma">
+
+<style>
+body,h1,h2,h3,h4,h5,h6 {
+  font-family:"Karma",sans-serif
+}
+
+.w3-bar-block .w3-bar-item {
+  padding:20px
+}
+</style>
+
+<body>
+
+<!-- Sidebar -->
+
+<nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left"
+style="display:none;z-index:2;width:40%;min-width:300px"
+id="mySidebar">
+
+<a href="javascript:void(0)"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+Close Menu </a>
+
+<a href="#"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+Acerca de </a>
+
+<a href="#inicio"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+Inicio </a>
+
+<a href="index.pedido.html"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+Tienda </a>
+
+<a href="#contacto"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+Contacto </a>
+
+<a href="mapa.html"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+Mapa </a>
+
+</nav>
+
+<!-- Top Menu -->
+
+<div class="w3-top">
+
+  <div class="w3-flex w3-black w3-xlarge"
+  style="max-width:3000px;margin:auto;align-items:center">
+
+<button class="w3-button w3-padding-16"
+onclick="w3_open()">
+☰
+</button>
+
+<div class="w3-padding-16 w3-center" style="flex:0.98">
+Mi Pan
+</div>
+
+<div class="w3-padding-16">
+Mail
+</div>
+
+  </div>
+
+</div>
+
+<!-- Page Content -->
+    <link rel="stylesheet" href="css/proyecto.css">
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+  <header class="portada-marco" id="inicio">
+ <div class="portada">
+    <h1>MI PAN</h1>
+    <p class="subtitulo-portada">PANADERÍA ARTESANAL</p>
+     <div class="cuadro-izquierdo">
+            <p>Pan recién horneado</p>
+            <p>Ingredientes frescos</p>
+        </div>
+
+        <div class="cuadro-derecho">
+            <p>Hecho con amor</p>
+            <p>Sabor artesanal</p>
+        </div>
+     
+    <img src="img/centro.png" class="pan-centro" alt="Pan artesanal">
+
+    <div class="texto-portada">
+        <h2>El sabor de lo recién horneado</h2>
+        <p>Donde cada pan cuenta una historia, horneado con amor y los mejores ingredientes.</p>
+        <a href="#Pastel" class="boton-portada"><p>!Tienes que probar este pan!</p></a>
+    </div>
+</div>
+</header>
+    <div class="marquee">
+        <marquee>
+            <div class="marquee-contenido">
+            <p>🍩 Donas desde </p>
+            <p>🥐 Pan dulce desde </p>
+            <p>🍯 Buñuelos recién hechos</p>
+            <p>🥖 Pan salado fresco cada día</p>
+            <p> ❗🥐 SI EL PRECIO NO APARECE EN LA SECCIÓN, LO ENCONTRARÁS DEBAJO DE LA IMAGEN ❗🍞
+            </div>
+        </marquee>
+    </div>
+
+       <section class="banner">
+
+    <div class="banner-texto">
+        <div class="banner-linea">
+        </div>
+
+        <h1>Bienvenidos a Mi Pan</h1>
+
+        <p>Donde cada pan cuenta una historia, horneado con amor y los mejores ingredientes.</p>
+
+        <div class="imagen-banner">
+            <img src="img/basta.jpg" alt="Panadería Mi Pan">
+        </div>
+
+    </div>
+</section>
+
+    <div class="separador">❦❦❦</div>
+    <section class="pasteles-seccion" id="pasteles">
+        <h2 class="pasteles-titulo">🌾 NUESTROS PASTELES 🌾</h2>
+        <div class="productos-grid">
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/shadan.png" alt="Pastel Shadan" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Especial $360 c/u</p>
+                    <h3 class="producto-nombre">Pastel Shadan</h3>
+                    <p class="producto-descripcion">Delicioso y cremoso</p>
+                </div>
+                <input type="number" id="pastel1" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/piñon.png" alt="Pastel Piñón" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $385 c/u</p>
+                    <h3 class="producto-nombre">Pastel Piñón</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel2" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/ferrero.jpg" alt="Pastel ferrero" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $385 c/u</p>
+                    <h3 class="producto-nombre">Pastel ferrero</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel3" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/kinder.jpg" alt="Pastel kinder" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $385 c/u</p>
+                    <h3 class="producto-nombre">Pastel de huevo kinder</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel4" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/gansito.png" alt="Pastel Gansito" class="producto-imagen">
+                </div>
+                <div class="producto-info" id="Pastel">
+                    <p class="producto-tipo">Premium  $385 c/u</p>
+                    <h3 class="producto-nombre">Pastel de gansito</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel5" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/trufa.png" alt="Pastel trufa" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $360 c/u</p>
+                    <h3 class="producto-nombre">Pastel trufa</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel6" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/rompope.png" alt="Pastel de rompope" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $360 c/u</p>
+                    <h3 class="producto-nombre">Pastel de rompope</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel7" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/mango.png" alt="Pastel mango" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $360 c/u</p>
+                    <h3 class="producto-nombre">Pastel mango</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel8" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/flanecito.png" alt="Pastel flanecito" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $360 c/u</p>
+                    <h3 class="producto-nombre">Pastel flanecito</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel9" placeholder="Agregar al carrito">
+            </div>
+            <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/choco.png" alt="Pastel chococapuchino" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $360 c/u</p>
+                    <h3 class="producto-nombre">Pastel chococapuchino</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel10" placeholder="Agregar al carrito">
+            </div>
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/napolitano.png" alt="Pastel napolitano" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $260 c/u</p>
+                    <h3 class="producto-nombre">Pastel napolitano</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel11" placeholder="Agregar al carrito">
+            </div>
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/tiramisu.jpg" alt="Pastel tiramisu" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $225 c/u</p>
+                    <h3 class="producto-nombre">Pastel tiramisu</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel12" placeholder="Agregar al carrito">
+            </div>
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/ho.jpg" alt="Pastel mil hojas" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $45 c/u</p>
+                    <h3 class="producto-nombre">Pastel mil hojas</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel13" placeholder="Agregar al carrito">
+            </div>
+  
+    
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/barra dobo.png" alt="Pastel barra dobo" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $200 c/u</p>
+                    <h3 class="producto-nombre">Pastel barra dobo</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel14" placeholder="Agregar al carrito">
+            </div>
+     
+  
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/2.jpg" alt="Rebanada chiskey" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $50 c/u</p>
+                    <h3 class="producto-nombre">Rebanada chiskey</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel15" placeholder="Agregar al carrito">
+            </div>
+  
+        
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/tartas.jpg" alt="Tarta mini" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $45 c/u</p>
+                    <h3 class="producto-nombre">Tarta mini</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel16" placeholder="Agregar al carrito">
+            </div>
+      
+       
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/zarzamora.png" alt="Tarta zarzamora" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $240 c/u</p>
+                    <h3 class="producto-nombre">Tarta zarzamora</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel17" placeholder="Agregar al carrito">
+            </div>
+        
+        
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/barra de caramelo.jpg" alt="barra caramelo" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $45 c/u</p>
+                    <h3 class="producto-nombre">Barra caramelo</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel18" placeholder="Agregar al carrito">
+            </div>
+     
+        
+             <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/pan de queso.jpg" alt="Pan de queso" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $160 c/u</p>
+                    <h3 class="producto-nombre">Pan de queso</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel19" placeholder="Agregar al carrito">
+            </div>
+      
+        <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/barra mil hojas.png" alt="Barrita mil hojas" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $45 c/u</p>
+                    <h3 class="producto-nombre">Barrita mil hojas</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel20" placeholder="Agregar al carrito">
+            </div>
+        
+        <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/mokita.png" alt="Mokita" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $30 c/u</p>
+                    <h3 class="producto-nombre">Mokita</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel21" placeholder="Agregar al carrito">
+            </div>
+        
+        <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/reina.png" alt="Reyna" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $30 c/u</p>
+                    <h3 class="producto-nombre">Reyna</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel22" placeholder="Agregar al carrito">
+            </div>
+       
+        <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/ches.png" alt="Cheesecake" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $335 c/u</p>
+                    <h3 class="producto-nombre">Chesecake</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel23" placeholder="Agregar al carrito">
+            </div>
+        
+        <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/raton.jpeg" alt="Raton" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $25 c/u</p>
+                    <h3 class="producto-nombre">Raton</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel24" placeholder="Agregar al carrito">
+            </div>
+        
+        <div class="producto-tarjeta">
+                <div class="producto-imagen-contenedor">
+                    <img src="img/tortuga.jpeg" alt="Tortuga" class="producto-imagen">
+                </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $30 c/u</p>
+                    <h3 class="producto-nombre">Tortuga</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel25" placeholder="Agregar al carrito">
+            </div>
+       
+        <div class="producto-tarjeta">
+            <div class="producto-imagen-contenedor">
+                <img src="img/minis.jpg" alt="Pastel mini" class="producto-imagen">
+            </div>
+                <div class="producto-info">
+                    <p class="producto-tipo">Premium  $57 c/u</p>
+                    <h3 class="producto-nombre">Pastel mini</h3>
+                    <p class="producto-descripcion">Tradicional y elegante</p>
+                </div>
+                <input type="number" id="pastel26" placeholder="Agregar al carrito">
+            </div>
+        </div>
+        </div>
+
+        <br><br><br>
+        </div>
+   <div class="zona-pago">
+
+    <button id="pagar" class="Listas-productos3">Pagar</button>
+
+    <div class="total-carrito">
+        <label for="total">TOTAL DE TU COMPRA</label>
+        <div class="cantidad-total">
+            <span>$</span>
+            <input type="number" id="total" readonly disabled class="total">
+        </div>
+    </div>
+
+    <p id="res"></p>
+
+    <button id="comprar" class="Listas-productos3" style="display:none;">
+        Comprar
+    </button>
+
+</div>
+
+</section>
+    <div class="separador">❦❦❦</div>
+<script>
+    const inputTotal = document.getElementById('total');
+    const btnComprar = document.getElementById('comprar');
+
+    document.getElementById('pagar').addEventListener('click', () => {
+        const n1 = Number(document.getElementById('pastel1').value);
+        const n2 = Number(document.getElementById('pastel2').value);
+        const n3 = Number(document.getElementById('pastel3').value);
+        const n4 = Number(document.getElementById('pastel4').value);
+        const n5 = Number(document.getElementById('pastel5').value);
+        const n6 = Number(document.getElementById('pastel6').value);
+        const n7 = Number(document.getElementById('pastel7').value);
+        const n8 = Number(document.getElementById('pastel8').value);
+        const n9 = Number(document.getElementById('pastel9').value);
+        const n10 = Number(document.getElementById('pastel10').value);
+        const n11 = Number(document.getElementById('pastel11').value);
+        const n12 = Number(document.getElementById('pastel12').value);
+        const n13 = Number(document.getElementById('pastel13').value);
+        const n14 = Number(document.getElementById('pastel14').value);
+        const n15 = Number(document.getElementById('pastel15').value);
+        const n16 = Number(document.getElementById('pastel16').value);
+        const n17 = Number(document.getElementById('pastel17').value);
+        const n18 = Number(document.getElementById('pastel18').value);
+        const n19 = Number(document.getElementById('pastel19').value);
+        const n20 = Number(document.getElementById('pastel20').value);
+        const n21 = Number(document.getElementById('pastel21').value);
+        const n22 = Number(document.getElementById('pastel22').value);
+        const n23 = Number(document.getElementById('pastel23').value);
+        const n24 = Number(document.getElementById('pastel24').value);
+        const n25 = Number(document.getElementById('pastel25').value);
+        const n26 = Number(document.getElementById('pastel26').value);
+
+        const shadan = 360;
+        const pinon = 385;
+        const ferrero = 385;
+        const kinder = 385;
+        const gansito = 385;
+        const trufa = 385;
+        const rompope = 360;
+        const mango = 360;
+        const flanecito = 0;
+        const chococapuchino = 360;
+        const napolitano = 260;
+        const tiramisu = 225;
+        const milHojas = 190;
+        const barraDobo = 200;
+        const chiskey = 50;
+        const tartaMini = 45;
+        const tartaZarzamora = 240;
+        const barraCaramelo = 45;
+        const panQueso = 160;
+        const barritaMilHojas = 45;
+        const mokita = 30;
+        const reyna = 30;
+        const cheesecake = 335;
+        const raton = 25;
+        const tortuga = 30;
+        const pastelMini = 57;
+
+        const precio1 = shadan*n1;
+        const precio2 = pinon*n2;
+        const precio3 = ferrero*n3;
+        const precio4 = kinder*n4;
+        const precio5 = gansito*n5;
+        const precio6 = trufa*n6;
+        const precio7 = rompope*n7;
+        const precio8 = mango*n8;
+        const precio9 = flanecito*n9;
+        const precio10 = chococapuchino*n10;
+        const precio11 = napolitano*n11;
+        const precio12 = tiramisu*n12;
+        const precio13 = milHojas*n13;
+        const precio14 = barraDobo*n14;
+        const precio15 = chiskey*n15;
+        const precio16 = tartaMini*n16;
+        const precio17 = tartaZarzamora*n17;
+        const precio18 = barraCaramelo*n18;
+        const precio19 = panQueso*n19;
+        const precio20 = barritaMilHojas*n20;
+        const precio21 = mokita*n21;
+        const precio22 = reyna*n22;
+        const precio23 = cheesecake*n23;
+        const precio24 = raton*n24;
+        const precio25 = tortuga*n25;
+        const precio26 = pastelMini*n26;
+
+        const resultado = precio1+precio2+precio3+precio4+precio5+precio6+precio7+precio8+precio9+precio10+precio11+precio12+precio13+precio14+precio15+precio16+precio17+precio18+precio19+precio20+precio21+precio22+precio23+precio24+precio25+precio26;
+        inputTotal.value = resultado;
+        document.getElementById("res").textContent = "";
+        btnComprar.style.display = 'inline-block';
+    });
+
+    btnComprar.addEventListener('click', () => {
+        const totalIngresado = inputTotal.value;
+        if (totalIngresado.trim() === "" || Number(totalIngresado) <= 0) {
+            document.getElementById("res").textContent = "El total a pagar debe ser mayor a 0";
+            return;
+        }
+        localStorage.setItem('totalGuardado', totalIngresado);
+        window.location.href = 'pedido.html';
+    });
+</script>
+
+<script>
+const boton = document.getElementById("miboton");
+
+boton.addEventListener("mouseover", function() {
+    boton.style.backgroundColor = "#902B2B";
+    boton.textContent = "🥖 Un pan para el susto";
+});
+
+boton.addEventListener("mouseout", function() {
+    boton.style.backgroundColor = "#000000";
+    boton.textContent = "Ver nuestro menú";
+});
+</script>
+
+<script>
+
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+}
+
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+}
+</script>
+</body>
+<div class="w3-center w3-padding-32">
+  <div class="w3-bar">
+    <a href="pagina2.html" class="w3-bar-item w3-button w3-hover-black">«</a>
+    <a href="index.html" class="w3-bar-item w3-button w3-hover-black">1</a>
+    <a href="pagina2.html" class="w3-bar-item w3-button w3-hover-black">2</a>
+    <a href="#" class="w3-bar-item w3-black w3-button">3</a>
+    <a href="pagina4.html" class="w3-bar-item w3-button w3-hover-black">4</a>
+    <a href="pagina4.html" class="w3-bar-item w3-button w3-hover-black">»</a>
+  </div>
+</div>
+    <footer class="w3-grid footer2 w3-padding-32" 
+style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px">
+
+  <div>
+
+<h3>BLOG POSTS</h3>
+
+<ul class="w3-ul w3-hoverable">
+
+  <li class="w3-padding-16">
+    <img src="img\Propietario.jpg"
+    alt="Workshop"
+    class="w3-left w3-margin-right"
+    style="width:50px">
+
+    <span class="w3-large">Creador y Propietario</span><br>
+    <span>Carlos Otegui Hernández</span>
+  </li>
+</ul>
+
+  </div>
+
+  <div class="w3-serif">
+
+<h3>Populares</h3>
+<p>
+  <span class="w3-tag w3-black w3-margin-bottom">Bolillo</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Concha</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Panque</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Dona</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Moño</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Oreja</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Merengue</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Telera</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Pizzas</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Pan de muerto</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Rosca de Reyes</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Panque chino</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Quesito</span>
+  <span class="w3-tag w3-dark-grey w3-medium w3-margin-bottom">Ojo de Buey</span>
+</p>
+
+</div>
+
+</footer>
+<br><br>
+    <footer id="contacto" class="footer">
+        <p class="footer-logo">Mi Pan</p>
+        <div class="footer-info">
+            <a href="mapa.html"><p><strong>📍 Dirección:</strong> Avenida prados del nte. 6, San pablo de las salinas, mex</p></a>
+            <p><strong>📞 Teléfono:</strong> 55-1323-9191</p>
+            <p><strong>🕐 Horario:</strong>  6:00 am | 9:00 pm </p>
+        </div>
+        <p style="margin-top: 25px; font-size: 13px; color: #777;">© 2026 Mi Pan — Con amor, horneado cada día</p>
+    </footer> 
+</html>

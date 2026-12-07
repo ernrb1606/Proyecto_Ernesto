@@ -1,0 +1,117 @@
+<!doctype>
+<html lang="es">
+<head>
+	<title>Mi Pan</title>
+	<style>
+		body{
+			color: #4b3480;
+			font-family: arial;
+			text-align: center;
+			margin: 0;
+			padding: 40px 20px;
+			background-color: #E3BB9F;
+		}
+		h1{
+			color: #805A40;
+			text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+			margin-bottom: 30px;
+			font-family: serif;
+			font-size: 42px;
+			font-weight: 700;
+		}
+		.pan{
+			display: flex;
+			flex-wrap: wrap;
+			gap: 25px;
+			max-width: 800px;
+			margin: 0 auto;
+			justify-content: center;
+		}
+		.tarjeta {
+			width: 300px;
+			height: 200px;
+			position: relative;
+			overflow: hidden;
+			border-radius: 16px;
+			box-shadow: 0 8px 18px rgba(75, 52, 128, 0.25);
+			cursor: pointer;
+		}
+		.tarjeta img{
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			transition: 0.3s ease;
+		}
+		.tarjeta:hover img{
+			opacity: 0.6;
+		}
+		.texto1{
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			color: white;
+			font-weight: bold;
+			font-size: 16px;
+			font-family: sans-serif;
+			box-sizing: border-box;
+			padding: 20px;
+			opacity: 0;
+			transition: 0.3s ease;
+			background-color: rgba(0, 0, 0, 0.75);
+			padding: 20px;
+			align-items: center;
+			text-align: center;
+		}
+		.tarjeta:hover .texto1{
+			opacity: 1;
+		}
+        .Listas-productos3 {
+        	display: inline-block;
+        	background-color: #A34735;
+        	color: white;
+        	border: 2px solid #610C04;
+        	border-radius: 6px;
+        	padding: 15px 20px;
+        	font-size: 18px;
+        	margin: 10px;
+        }
+        .Listas-productos3:hover {
+        	background-color: #1A1A1A;
+        	color: white;
+        }
+	</style>
+</head>
+<body>
+	<h1>MI PAN</h1>
+	<div class="pan">
+		<div class="tarjeta">
+			<img src="img\1.jpg">
+			<div class="texto1">NUESTRO PAN:Elaboramos nuestro pan de forma artesanal, amasandolo con paciencia y dejandolo fermentar naturalmente. solo usamos ingredientes de calidad ,sin prisas,para que cada pieza tenga el sabor autentico de siempre</div>
+		</div>
+		<div class="tarjeta">
+			<img src="img\ingredientes.jpg">
+			<div class="texto1">INGREDIES: Seleccionamos lo mejor para ti : harina de calidad ,huevos frescos,mantequilla pura y el azucar justa.Sin conservadores innecesarios,porque creemos que lo mejor es lo natural</div>
+			</div>
+			<div class="tarjeta">
+				<img src="img\horneado.jpg">
+				<div class="texto1">HORNEADO CADA DIA: Cada mañana encendemos el horno temprano para que cuando llegues,encuentres todo recien hecho .El olor a pan caliente es nuestra mejor bienvenida</div>
+			</div>
+			<div class="tarjeta">
+				<img src="img\1980.jpg">
+				<div class="texto1">DESDE 1980: Una tradicion familiar que comenzo en 1980.Mas de 40 años horneando con las mismas recetas y el mismo amor,de generacion en generacion</div>
+			</div>
+			<div class="tarjeta">
+				<img src="img\a mano.jpg">
+				<div class="texto1">HECHO A MANO: Nada de maquinas que lo hagan todo.Amasamos,formamos y decoramos cada pieza con nuestras manos ,igual que se hacia antes</div>
+			</div>
+			<div class="tarjeta">
+				<img src="img\ultimo.jpg">
+				<div class="texto1">PARA TI: No solo vendemos pan:queremos que cuando lo pruebes ,sientas el cariño con el que lo hicimos.Para tu desayuno ,tu merienda o ese detalle que hace tu dia mejor</div>
+			</div>
+		</div>
+		<a href="index.html"><button class="Listas-productos3">REGRESAR AL MENU</button></a>
+	</div>
+</body>
+</html>
